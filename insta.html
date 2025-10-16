@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Instagram Profile Design</title>
+<style>
+    body {
+        margin: 0;
+        background-color: #000;
+        font-family: Arial, sans-serif;
+        color: #fff;
+    }
+    .profile-container {
+        width: 900px;
+        margin: auto;
+        padding-top: 30px;
+    }
+    .header {
+        display: flex;
+        align-items: center;
+    }
+    .avatar {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        border: 3px solid #d6249f;
+        margin-right: 30px;
+    }
+    .profile-info h2 {
+        margin: 0;
+        font-size: 28px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+    .profile-info .blue-tick {
+        width: 18px;
+        height: 18px;
+    }
+    .stats {
+        display: flex;
+        gap: 30px;
+        margin: 10px 0;
+    }
+    .btn {
+        display: inline-block;
+        background-color: #0095F6;
+        padding: 8px 15px;
+        border-radius: 8px;
+        cursor: pointer;
+        font-weight: bold;
+        margin-right: 10px;
+    }
+    .grid {
+        margin-top: 25px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 5px;
+    }
+    .grid img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+    }
+</style>
+</head>
+<body>
+<div class="profile-container">
+    <div class="header">
+        <img class="avatar" src="https://i.pinimg.com/1200x/d1/2f/e7/d12fe78cdad5bd32e8f0bea1263196a9.jpg" alt="Avatar">
+        <div class="profile-info">
+            <h2>adrianalima <img class="blue-tick" src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Twitter_Verified_Badge.svg"></h2>
+            <div class="stats">
+                <span><b>34</b> публикации</span>
+                <span><b>19,6 млн</b> подписчики</span>
+                <span><b>974</b> подписки</span>
+            </div>
+            <div>
+                <span class="btn">Подписаться</span>
+                <span class="btn" style="background:#333;">Сообщение</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="grid">
+        <img src="https://i.pinimg.com/736x/f6/6b/53/f66b537480d72eb48d8d5827a49211e0.jpg">
+        <img src="https://i.pinimg.com/736x/0b/7c/ee/0b7cee8a542b80ae5f293fc0e44638b2.jpg">
+        <img src="https://i.pinimg.com/736x/f5/41/87/f541879583666908af81ef8d9ea1ee6e.jpg">
+        <img src="https://i.pinimg.com/736x/48/8e/43/488e43b26d8e1afdfdd22da7bbc2c8db.jpg">
+        <img src="https://i.pinimg.com/736x/23/90/1e/23901e4f2fcff627529f1d2161a0d8cc.jpg">
+        <img src="https://i.pinimg.com/736x/83/f0/95/83f095b77cc70a64b3f309073003f0fa.jpg">
+    </div>
+</div>
+</body>
+</html>
+
+
+
